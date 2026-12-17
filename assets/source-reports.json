@@ -1,0 +1,17 @@
+{
+  "review_date": "2026-12-17",
+  "sources": [
+    {
+      "filename": "Report.pdf",
+      "sha256": "a76843350fd01f68c9ecee17883e87a095206443f08e7a60b692303efe05776b",
+      "size_bytes": 6831682,
+      "use": "historical evidence only; not rerun during skill creation"
+    },
+    {
+      "filename": "AsBuilt_Assembly_R10.pdf",
+      "sha256": "ce82fe8fc38f6e3a001eb8026516daf197816ef80a8254a451f922221f6c4264",
+      "size_bytes": 59119155,
+      "use": "historical evidence only; not rerun during skill creation"
+    }
+  ]
+}

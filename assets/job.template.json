@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "skill_version": "1.0.0",
+  "project": null,
+  "task": null,
+  "stage": null,
+  "source": {
+    "blend_path": null,
+    "sha256": null,
+    "appearance_version": null,
+    "assembly_version": null,
+    "evidence_origin": null
+  },
+  "reference_lock": [],
+  "scope": {
+    "allowed_changes": [],
+    "preserve": [],
+    "excluded": [],
+    "user_freeze_decision": null
+  },
+  "environment": {
+    "blender_executable": null,
+    "blender_version": null,
+    "connection": null,
+    "scene": null,
+    "view_layer": null,
+    "length_unit": null,
+    "millimeters_per_blender_unit": null,
+    "coordinate_convention": null,
+    "device": null
+  },
+  "manufacturing": {
+    "target_height_mm": null,
+    "process": null,
+    "material": null,
+    "paint_film_um": {
+      "male_surface": null,
+      "female_surface": null
+    },
+    "process_consumption_mm": null,
+    "interface_budget_file": null
+  },
+  "counts": {
+    "functional_groups": null,
+    "moving_units": null,
+    "interfaces": null,
+    "evaluated_mesh_objects": null,
+    "connected_shells": null,
+    "manufacturing_solids": null,
+    "print_files": null,
+    "first_batch_subset": []
+  },
+  "checks": [],
+  "issue_register": [],
+  "deliverables": [],
+  "next_actions": []
+}

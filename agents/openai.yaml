@@ -1,0 +1,8 @@
+interface:
+  display_name: 小悠 · Blender 手办工坊
+  short_description: 从参考匹配到拆件试装，保留造型、版本与可追溯验收证据的专属流程
+  default_prompt: 使用 $yuu-blender-figurine，核对当前手办工程与验收状态，完成本轮授权的建模或拆件任务并交付证据。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
